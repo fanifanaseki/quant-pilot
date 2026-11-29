@@ -53,10 +53,6 @@ SIGNATURE UI FEATURES
 13. Onboarding: 5-step spotlight tour on first launch and a Beginner/Pro toggle that simplifies or expands the information shown.
 14. "Run Demo Scenario" button that instantly plays a perfect sweep so the app looks alive in a recording.
 
-SOCIAL FOLLOW (config in one file, config/social.ts)
-- YouTube: https://www.youtube.com/@sumedhhkumar?sub_confirmation=1
-- Instagram: https://www.instagram.com/sumedhhkumar.ai/ (on mobile also try instagram://user?username=sumedhhkumar.ai, with the web URL as the fallback).
-- Top bar: two glowing pill buttons, "Subscribe on YouTube" (red glow) and "Follow on Instagram" (pink-violet gradient).
 - Welcome modal after the intro: "Support the creator" with both buttons, opening in a new tab (target="_blank", rel="noopener noreferrer"), plus a "Skip for now" link. After a click, show "Thanks! Tap Subscribe / Follow in the tab that opened." Remember it in localStorage so it does not repeat.
 - Also add a dock item, a footer row, and a one-time toast after the first paper trade or backtest.
 - Never claim to verify follows and never lock features behind them.
